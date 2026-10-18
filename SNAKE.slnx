@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SNAKE.vcxproj" Id="60e55e25-cd13-483a-b57d-f99eaef3f730" />
+</Solution>
